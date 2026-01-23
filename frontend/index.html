@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello Kitty Chat 🎀</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="chat-card">
+        <div class="chat-header">
+            <img src="assets/img/hellokitty.png" class="header-avatar" onerror="this.src='https://i.pinimg.com/originals/f1/44/85/f144857b686e0682245b78d23d8c199f.png'">
+            <div class="header-text">
+                <img src="assets/img/logo.png" alt="Hello Kitty Chat" class="header-logo">
+                <p>@HKChatBot</p>
+            </div>
+        </div>
+
+        <div id="chat-window" class="chat-window">
+            </div>
+
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Escreva algo fofo...">
+            <button onclick="sendMessage()">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                    <path fill="#ff5cb4" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+                </svg>
+            </button>
+        </div>
+    </div>
+    <script src="js/config.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

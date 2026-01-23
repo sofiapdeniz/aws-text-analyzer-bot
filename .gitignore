@@ -1,0 +1,8 @@
+frontend/js/config.js
+
+.DS_Store
+.vscode/
+node_modules/
+
+__pycache__/
+*.py[cod]
